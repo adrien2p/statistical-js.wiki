@@ -1,1 +1,1 @@
-@adrien2p - 2017
+©2017 adrien2p
