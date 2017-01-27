@@ -85,4 +85,16 @@ console.log(variances);
 // 2
 ```
 
+#### Standard déviation
+
+`statistical.stdDeviation({Array})`
+
+```javascript
+const dataSet = [1, 2, 3];
+const std = statistical.stdDeviation(dataSet);
+console.log(std);
+
+// Show in the console :
+// 0.81...
+```
 
