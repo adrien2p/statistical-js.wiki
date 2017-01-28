@@ -1,4 +1,4 @@
-To provide you the possibility to extract immediately the performance of the execution of statistic on you dataSet, i've made a method   `statistical.performance(methodName: string, param: Array): param of the method to execute it`
+To provide you the possibility to extract immediately the performance of the execution of statistic on you dataSet, i've made a method   `statistical.performance(method: string, param: Array): param of the method to execute it`
 
 ### Example
 
