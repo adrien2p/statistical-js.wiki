@@ -58,9 +58,9 @@ console.log(mode2);
 // 1
 ```
 
-#### Average
+#### Mean
 
-`statistical.average(dataSet: Array)`
+`statistical.mean(dataSet: Array)`
 
 ```javascript
 const dataSet = [0, 1, 2, 3, 4];
