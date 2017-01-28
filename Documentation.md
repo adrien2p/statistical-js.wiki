@@ -98,3 +98,34 @@ console.log(std);
 // 0.81...
 ```
 
+#### Quartile
+
+`statistical.quartile({Array})`
+
+```javascript
+const dataSet = [1, 2, 3, 4, 19, 5, 6, 15, 50, 23, 14, 45];
+
+const allQuartile = statistical.quartile(dataSet);
+console.log(allQuartile);
+
+const specificQuartile = statistical.quartile(dataSet, 2);
+console.log(specificQuartile);
+
+// Show in the console :
+// [3, 6, 19, 50]
+// 6
+```
+
+#### Percentile
+
+`statistical. Percentile({Array})`
+
+```javascript
+const dataSet = [1, 2, 3, 4, 19, 5, 6, 15, 50, 23, 14, 45];
+
+const percentile = statistical.percentile(dataSet, 30);
+console.log(percentile);
+
+// Show in the console :
+// 5
+```
