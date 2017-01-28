@@ -8,7 +8,7 @@ const statistical = require('statistical');
 
 #### Sum
 
-`statistical.sum({Array})`
+`statistical.sum(dataSet: Array)`
 
 ```javascript
 const dataSet = [0, 1, 2, 3, 4];
@@ -22,7 +22,7 @@ console.log(sums);
 
 #### Median
 
-`statistical.median({Array})`
+`statistical.median(dataSet: Array)`
 
 ```javascript
 const odddataSet = [0, 1, 2, 3, 4];
@@ -41,7 +41,7 @@ console.log(median2);
 
 #### Mode
 
-`statistical.mode({Array})`
+`statistical.mode(dataSet: Array)`
 
 ```javascript
 const dataSet1 = [0, 1, 2, 3, 4];
@@ -60,7 +60,7 @@ console.log(mode2);
 
 #### Average
 
-`statistical.average({Array})`
+`statistical.average(dataSet: Array)`
 
 ```javascript
 const dataSet = [0, 1, 2, 3, 4];
@@ -74,7 +74,7 @@ console.log(avg);
 
 #### Variance
 
-`statistical.variance({Array})`
+`statistical.variance(dataSet: Array)`
 
 ```javascript
 const dataSet = [0, 1, 2, 3, 4];
@@ -87,7 +87,7 @@ console.log(variances);
 
 #### Standard déviation
 
-`statistical.stdDeviation({Array})`
+`statistical.stdDeviation(dataSet: Array)`
 
 ```javascript
 const dataSet = [1, 2, 3];
@@ -100,7 +100,7 @@ console.log(std);
 
 #### Quartile
 
-`statistical.quartile({Array})`
+`statistical.quartile(dataSet: Array, index?: number)`
 
 ```javascript
 const dataSet = [1, 2, 3, 4, 19, 5, 6, 15, 50, 23, 14, 45];
@@ -118,7 +118,7 @@ console.log(specificQuartile);
 
 #### Percentile
 
-`statistical. Percentile({Array})`
+`statistical. Percentile(dataSet: Array, index?: number)`
 
 ```javascript
 const dataSet = [1, 2, 3, 4, 19, 5, 6, 15, 50, 23, 14, 45];
