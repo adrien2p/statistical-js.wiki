@@ -1,0 +1,1 @@
+To provide you best performances into your utilization of `statistical-js`
