@@ -10,14 +10,26 @@ Default settings :
 console.log(statistical.settings)
 // show in the console
 // {
-//   cache: {
-//      enabled: true,
-//      rootElementCount: 10,
-//      subElementCount: 30
-//   }
+//     cache: {
+//         enabled: true,
+//         rootElementCount: 10,
+//         subElementCount: 30
+//     }
 // }
 ```
 
 * `enabled`: Active cache for the future calculation.
 * `rootElementCount`: How many methods will be saved in the cache.
 * `subElementCount`: How many results will be saved in rootElement (method saved).
+
+To override the default settings, see below :
+
+```javascript
+statistical.settings = {
+    cache: {
+        enable: true,
+        rootElementCount: 100,
+        subElementCount: 300
+    }
+};
+```
