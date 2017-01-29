@@ -1,4 +1,4 @@
-To provide you with the best performance when using `statistical-js`, this library has implemented a variable cache system to save last calculations.
+To provide you with the best performance when using `statistical-js`, this library has implemented a variable cache system to save the last calculations.
 
 This cache is configurable to choose how many methods and calculations can be saved.
 
