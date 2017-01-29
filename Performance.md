@@ -8,6 +8,7 @@ Default settings :
 
 ```javascript
 console.log(statistical.settings)
+
 // show in the console
 // {
 //     cache: {
