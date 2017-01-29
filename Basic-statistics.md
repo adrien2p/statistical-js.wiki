@@ -1,9 +1,3 @@
-## import library
-
-```javascript
-const statistical = require('statistical');
-```
-
 ### Example
 
 #### Sum
