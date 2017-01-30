@@ -5,7 +5,7 @@
 `statistical.distribution.binomial(trials: Array, probability: number)`
 
 ```javascript
-const binomial = statistical.distribution.binomial(dataSet);
+const binomial = statistical.distribution.binomial(10, 0.5);
 
 console.log(binomial);
 
