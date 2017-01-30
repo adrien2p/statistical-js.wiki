@@ -28,7 +28,7 @@ To override the default settings, see below :
 ```javascript
 statistical.settings = {
     cache: {
-        enable: true,
+        enabled: true,
         rootElementCount: 100,
         subElementCount: 300
     }
