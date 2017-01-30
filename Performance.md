@@ -19,11 +19,19 @@ console.log(statistical.settings)
 // }
 ```
 
-* `enabled`: Active cache for the future calculation.
-* `rootElementCount`: How many methods will be saved in the cache.
-* `subElementCount`: How many results will be saved in rootElement (method saved).
+* `enabled`: Active cache for the future calculation. 
+ 
+> Permits the activation of the cache.
 
-To override the default settings, see below :
+* `rootElementCount`: How many methods will be saved in the cache.  
+
+> Manage the number of called methods saved in the cache.
+
+* `subElementCount`: How many results will be saved in rootElement.  
+
+> Manage the number of results `{date: Date, dataSet: Array, result: any}` saved in the method cache.
+
+If you need to override the default settings :
 
 ```javascript
 statistical.settings = {
