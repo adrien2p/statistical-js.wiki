@@ -1,5 +1,33 @@
 ### Example
 
+#### Min
+
+`statistical.base.min(dataSet: Array)`
+
+```javascript
+const dataSet = [0, 1, 2, 3, 4];
+const min = statistical.base.min(dataSet);
+
+console.log(min);
+
+// Show in the console :
+// 0
+```
+
+#### Max
+
+`statistical.base.max(dataSet: Array)`
+
+```javascript
+const dataSet = [0, 1, 2, 3, 4];
+const max = statistical.base. max(dataSet);
+
+console.log(max);
+
+// Show in the console :
+// 4
+```
+
 #### Sum
 
 `statistical.base.sum(dataSet: Array)`
