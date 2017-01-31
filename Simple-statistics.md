@@ -69,8 +69,8 @@ console.log(median2);
 const dataSet1 = [0, 1, 2, 3, 4];
 const dataSet2 = [0, 1, 1, 2];
 
-const mode1 = statistical.base.mode(dataSet);
-const mode2 = statistical.base.mode(dataSet);
+const mode1 = statistical.base.mode(dataSet1);
+const mode2 = statistical.base.mode(dataSet2);
 
 console.log(mode1);
 console.log(mode2);
