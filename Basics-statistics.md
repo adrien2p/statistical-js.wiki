@@ -175,17 +175,3 @@ console.log(percentile);
 // Show in the console :
 // 5
 ```
-
-#### Factorial
-
-`statistical.base.factorial(dataSet: Array)`
-
-```javascript
-const dataSet = [1, 2, 3, 4, 5];
-
-const fac = statistical.base.factorial(dataSet);
-console.log(fac);
-
-// Show in the console :
-// 120
-```
