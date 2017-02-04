@@ -32,7 +32,7 @@ console.log(ttest);
 
 ### T-test on two sample
 
-`statistical.tTestOneSample(dataSet: Array, mu: number)`
+`statistical.tTestOneSample(dataSet1: Array, dataSet2: Array)`
 
 ```javascript
 const dataSet1 = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
