@@ -10,7 +10,7 @@ const hm = statistical.harmonicMean(dataSet);
 console.log(hm);
 
 // Show in the console :
-// ~1.92
+// 1.92...
 ```
 
 #### Geometric mean
@@ -23,7 +23,7 @@ const gm = statistical.geometricMean(dataSet);
 console.log(gm);
 
 // Show in the console :
-// ~2.21
+// 2.21...
 ```
 
 #### Non biased variance
@@ -36,5 +36,5 @@ const sv = statistical.sampleVariance(dataSet);
 console.log(sv);
 
 // Show in the console :
-// ~1.66
+// 1.66...
 ```
