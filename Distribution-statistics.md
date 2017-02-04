@@ -45,7 +45,7 @@ console.log(binomial);
 `statistical.bernoulli(p: number)`
 
 ```javascript
-const bernoulli = statistical.bernoulli(10, 0.5);
+const bernoulli = statistical.bernoulli(0.5);
 
 console.log(bernoulli);
 
