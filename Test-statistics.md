@@ -26,7 +26,7 @@ const ttest = statistical.tTestOneSample(dataSet, 15);
 console.log(ttest);
 
 // Show in the console :
-// ~ -0.03
+// -0.03...
 
 ```
 
@@ -42,6 +42,6 @@ const ttest = statistical.tTestOneSample(dataSet1, dataSet2);
 console.log(ttest);
 
 // Show in the console :
-// ~ -0.52
+// -0.52...
 
 ```
