@@ -2,12 +2,12 @@
 
 #### Factorial
 
-`statistical.distribution.factorial(dataSet: Array)`
+`statistical.factorial(dataSet: Array)`
 
 ```javascript
 const dataSet = [1, 2, 3, 4, 5];
 
-const fac = statistical.distribution.factorial(dataSet);
+const fac = statistical.factorial(dataSet);
 console.log(fac);
 
 // Show in the console :
@@ -16,10 +16,10 @@ console.log(fac);
 
 #### Binomial
 
-`statistical.distribution.binomial(trials: Array, probability: number)`
+`statistical.binomial(trials: Array, probability: number)`
 
 ```javascript
-const binomial = statistical.distribution.binomial(10, 0.5);
+const binomial = statistical.binomial(10, 0.5);
 
 console.log(binomial);
 
@@ -42,10 +42,10 @@ console.log(binomial);
 
 #### Bernoulli
 
-`statistical.distribution.bernoulli(p: number)`
+`statistical.bernoulli(p: number)`
 
 ```javascript
-const bernoulli = statistical.distribution.bernoulli(10, 0.5);
+const bernoulli = statistical.bernoulli(10, 0.5);
 
 console.log(bernoulli);
 
@@ -59,10 +59,10 @@ console.log(bernoulli);
 
 #### Poisson
 
-`statistical.distribution.poisson(lamba: number)`
+`statistical.poisson(lamba: number)`
 
 ```javascript
-const poisson = statistical.distribution.poisson(0.85);
+const poisson = statistical.poisson(0.85);
 
 console.log(poisson);
 
