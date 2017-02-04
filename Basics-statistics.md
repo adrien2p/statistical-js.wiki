@@ -2,11 +2,11 @@
 
 #### Min
 
-`statistical.base.min(dataSet: Array)`
+`statistical.min(dataSet: Array)`
 
 ```javascript
 const dataSet = [0, 1, 2, 3, 4];
-const min = statistical.base.min(dataSet);
+const min = statistical.min(dataSet);
 
 console.log(min);
 
@@ -16,11 +16,11 @@ console.log(min);
 
 #### Max
 
-`statistical.base.max(dataSet: Array)`
+`statistical.max(dataSet: Array)`
 
 ```javascript
 const dataSet = [0, 1, 2, 3, 4];
-const max = statistical.base. max(dataSet);
+const max = statistical. max(dataSet);
 
 console.log(max);
 
@@ -30,11 +30,11 @@ console.log(max);
 
 #### Sum
 
-`statistical.base.sum(dataSet: Array)`
+`statistical.sum(dataSet: Array)`
 
 ```javascript
 const dataSet = [0, 1, 2, 3, 4];
-const sums = statistical.base.sum(dataSet);
+const sums = statistical.sum(dataSet);
 
 console.log(sums);
 
@@ -44,14 +44,14 @@ console.log(sums);
 
 #### Median
 
-`statistical.base.median(dataSet: Array)`
+`statistical.median(dataSet: Array)`
 
 ```javascript
 const odddataSet = [0, 1, 2, 3, 4];
 const evendataSet = [1, 2, 3, 4];
 
-const median1 = statistical.base.median(evendataSet);
-const median2 = statistical.base.median(odddataSet);
+const median1 = statistical.median(evendataSet);
+const median2 = statistical.median(odddataSet);
 
 console.log(median1);
 console.log(median2);
@@ -63,14 +63,14 @@ console.log(median2);
 
 #### Mode
 
-`statistical.base.mode(dataSet: Array)`
+`statistical.mode(dataSet: Array)`
 
 ```javascript
 const dataSet1 = [0, 1, 2, 3, 4];
 const dataSet2 = [0, 1, 1, 2];
 
-const mode1 = statistical.base.mode(dataSet1);
-const mode2 = statistical.base.mode(dataSet2);
+const mode1 = statistical.mode(dataSet1);
+const mode2 = statistical.mode(dataSet2);
 
 console.log(mode1);
 console.log(mode2);
@@ -82,11 +82,11 @@ console.log(mode2);
 
 #### Mean
 
-`statistical.base.mean(dataSet: Array)`
+`statistical.mean(dataSet: Array)`
 
 ```javascript
 const dataSet = [0, 1, 2, 3, 4];
-const mean = statistical.base.mean(dataSet);
+const mean = statistical.mean(dataSet);
 
 console.log(mean);
 
@@ -96,11 +96,11 @@ console.log(mean);
 
 #### Variance
 
-`statistical.base.variance(dataSet: Array)`
+`statistical.variance(dataSet: Array)`
 
 ```javascript
 const dataSet = [0, 1, 2, 3, 4];
-const variances = statistical.base.variance(dataSet);
+const variances = statistical.variance(dataSet);
 console.log(variances);
 
 // Show in the console :
@@ -109,11 +109,11 @@ console.log(variances);
 
 #### Standard déviation
 
-`statistical.base.stdDeviation(dataSet: Array)`
+`statistical.stdDeviation(dataSet: Array)`
 
 ```javascript
 const dataSet = [1, 2, 3];
-const std = statistical.base.stdDeviation(dataSet);
+const std = statistical.stdDeviation(dataSet);
 console.log(std);
 
 // Show in the console :
@@ -122,15 +122,15 @@ console.log(std);
 
 #### Quartile
 
-`statistical.base.quartile(dataSet: Array, index?: number)`
+`statistical.quartile(dataSet: Array, index?: number)`
 
 ```javascript
 const dataSet = [1, 2, 3, 4, 19, 5, 6, 15, 50, 23, 14, 45];
 
-const allQuartile = statistical.base.quartile(dataSet);
+const allQuartile = statistical.quartile(dataSet);
 console.log(allQuartile);
 
-const specificQuartile = statistical.base.quartile(dataSet, 2);
+const specificQuartile = statistical.quartile(dataSet, 2);
 console.log(specificQuartile);
 
 // Show in the console :
@@ -140,12 +140,12 @@ console.log(specificQuartile);
 
 #### Summary
 
-`statistical.base.summary(dataSet: Array)`
+`statistical.summary(dataSet: Array)`
 
 ```javascript
 const dataSet = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
 
-const summary = statistical.base.summary(dataSet);
+const summary = statistical.summary(dataSet);
 console.log(summary);
 
 // Show in the console :
@@ -164,12 +164,12 @@ console.log(summary);
 
 #### Percentile
 
-`statistical.base.percentile(dataSet: Array, index?: number)`
+`statistical.percentile(dataSet: Array, index?: number)`
 
 ```javascript
 const dataSet = [1, 2, 3, 4, 19, 5, 6, 15, 50, 23, 14, 45];
 
-const percentile = statistical.base.percentile(dataSet, 30);
+const percentile = statistical.percentile(dataSet, 30);
 console.log(percentile);
 
 // Show in the console :
