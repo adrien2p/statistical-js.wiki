@@ -1,12 +1,12 @@
 ### Exemple
 
 #### Harmonic mean
-`statistical.harmonicMean(dataSet: Array)`
+`statistical.harmonicMean(sample: Array)`
 
 ```javascript
-const dataSet = [1, 2, 3, 4, 5];
+const sample = [1, 2, 3, 4, 5];
 
-const hm = statistical.harmonicMean(dataSet);
+const hm = statistical.harmonicMean(sample);
 console.log(hm);
 
 // Show in the console :
@@ -14,12 +14,12 @@ console.log(hm);
 ```
 
 #### Geometric mean
-`statistical.geometricMean(dataSet: Array)`
+`statistical.geometricMean(sample: Array)`
 
 ```javascript
-const dataSet = [1, 2, 3, 4, 5];
+const sample = [1, 2, 3, 4, 5];
 
-const gm = statistical.geometricMean(dataSet);
+const gm = statistical.geometricMean(sample);
 console.log(gm);
 
 // Show in the console :
@@ -27,12 +27,12 @@ console.log(gm);
 ```
 
 #### Non biased variance
-`statistical.sampleVariance(dataSet: Array)`
+`statistical.sampleVariance(sample: Array)`
 
 ```javascript
-const dataSet = [1, 2, 3, 4, 5];
+const sample = [1, 2, 3, 4, 5];
 
-const sv = statistical.sampleVariance(dataSet);
+const sv = statistical.sampleVariance(sample);
 console.log(sv);
 
 // Show in the console :
