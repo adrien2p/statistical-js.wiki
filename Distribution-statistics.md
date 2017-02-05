@@ -2,12 +2,12 @@
 
 #### Factorial
 
-`statistical.factorial(dataSet: Array)`
+`statistical.factorial(sample: Array)`
 
 ```javascript
-const dataSet = [1, 2, 3, 4, 5];
+const sample = [1, 2, 3, 4, 5];
 
-const fac = statistical.factorial(dataSet);
+const fac = statistical.factorial(sample);
 console.log(fac);
 
 // Show in the console :
