@@ -2,11 +2,11 @@
 
 #### Min
 
-`statistical.min(dataSet: Array)`
+`statistical.min(sample: Array)`
 
 ```javascript
-const dataSet = [0, 1, 2, 3, 4];
-const min = statistical.min(dataSet);
+const sample = [0, 1, 2, 3, 4];
+const min = statistical.min(sample);
 
 console.log(min);
 
@@ -16,11 +16,11 @@ console.log(min);
 
 #### Max
 
-`statistical.max(dataSet: Array)`
+`statistical.max(sample: Array)`
 
 ```javascript
-const dataSet = [0, 1, 2, 3, 4];
-const max = statistical. max(dataSet);
+const sample = [0, 1, 2, 3, 4];
+const max = statistical. max(sample);
 
 console.log(max);
 
@@ -30,11 +30,11 @@ console.log(max);
 
 #### Sum
 
-`statistical.sum(dataSet: Array)`
+`statistical.sum(sample: Array)`
 
 ```javascript
-const dataSet = [0, 1, 2, 3, 4];
-const sums = statistical.sum(dataSet);
+const sample = [0, 1, 2, 3, 4];
+const sums = statistical.sum(sample);
 
 console.log(sums);
 
@@ -44,14 +44,14 @@ console.log(sums);
 
 #### Median
 
-`statistical.median(dataSet: Array)`
+`statistical.median(sample: Array)`
 
 ```javascript
-const odddataSet = [0, 1, 2, 3, 4];
-const evendataSet = [1, 2, 3, 4];
+const oddsample = [0, 1, 2, 3, 4];
+const evensample = [1, 2, 3, 4];
 
-const median1 = statistical.median(evendataSet);
-const median2 = statistical.median(odddataSet);
+const median1 = statistical.median(evensample);
+const median2 = statistical.median(oddsample);
 
 console.log(median1);
 console.log(median2);
@@ -63,14 +63,14 @@ console.log(median2);
 
 #### Mode
 
-`statistical.mode(dataSet: Array)`
+`statistical.mode(sample: Array)`
 
 ```javascript
-const dataSet1 = [0, 1, 2, 3, 4];
-const dataSet2 = [0, 1, 1, 2];
+const sample1 = [0, 1, 2, 3, 4];
+const sample2 = [0, 1, 1, 2];
 
-const mode1 = statistical.mode(dataSet1);
-const mode2 = statistical.mode(dataSet2);
+const mode1 = statistical.mode(sample1);
+const mode2 = statistical.mode(sample2);
 
 console.log(mode1);
 console.log(mode2);
@@ -82,11 +82,11 @@ console.log(mode2);
 
 #### Mean
 
-`statistical.mean(dataSet: Array)`
+`statistical.mean(sample: Array)`
 
 ```javascript
-const dataSet = [0, 1, 2, 3, 4];
-const mean = statistical.mean(dataSet);
+const sample = [0, 1, 2, 3, 4];
+const mean = statistical.mean(sample);
 
 console.log(mean);
 
@@ -96,11 +96,11 @@ console.log(mean);
 
 #### Variance
 
-`statistical.variance(dataSet: Array)`
+`statistical.variance(sample: Array)`
 
 ```javascript
-const dataSet = [0, 1, 2, 3, 4];
-const variances = statistical.variance(dataSet);
+const sample = [0, 1, 2, 3, 4];
+const variances = statistical.variance(sample);
 console.log(variances);
 
 // Show in the console :
@@ -109,11 +109,11 @@ console.log(variances);
 
 #### Standard déviation
 
-`statistical.stdDeviation(dataSet: Array)`
+`statistical.stdDeviation(sample: Array)`
 
 ```javascript
-const dataSet = [1, 2, 3];
-const std = statistical.stdDeviation(dataSet);
+const sample = [1, 2, 3];
+const std = statistical.stdDeviation(sample);
 console.log(std);
 
 // Show in the console :
@@ -122,15 +122,15 @@ console.log(std);
 
 #### Quartile
 
-`statistical.quartile(dataSet: Array, index?: number)`
+`statistical.quartile(sample: Array, index?: number)`
 
 ```javascript
-const dataSet = [1, 2, 3, 4, 19, 5, 6, 15, 50, 23, 14, 45];
+const sample = [1, 2, 3, 4, 19, 5, 6, 15, 50, 23, 14, 45];
 
-const allQuartile = statistical.quartile(dataSet);
+const allQuartile = statistical.quartile(sample);
 console.log(allQuartile);
 
-const specificQuartile = statistical.quartile(dataSet, 2);
+const specificQuartile = statistical.quartile(sample, 2);
 console.log(specificQuartile);
 
 // Show in the console :
@@ -140,12 +140,12 @@ console.log(specificQuartile);
 
 #### Summary
 
-`statistical.summary(dataSet: Array)`
+`statistical.summary(sample: Array)`
 
 ```javascript
-const dataSet = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
+const sample = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
 
-const summary = statistical.summary(dataSet);
+const summary = statistical.summary(sample);
 console.log(summary);
 
 // Show in the console :
@@ -164,12 +164,12 @@ console.log(summary);
 
 #### Percentile
 
-`statistical.percentile(dataSet: Array, index?: number)`
+`statistical.percentile(sample: Array, index?: number)`
 
 ```javascript
-const dataSet = [1, 2, 3, 4, 19, 5, 6, 15, 50, 23, 14, 45];
+const sample = [1, 2, 3, 4, 19, 5, 6, 15, 50, 23, 14, 45];
 
-const percentile = statistical.percentile(dataSet, 30);
+const percentile = statistical.percentile(sample, 30);
 console.log(percentile);
 
 // Show in the console :
