@@ -38,3 +38,29 @@ console.log(sv);
 // Show in the console :
 // 1.66...
 ```
+
+#### Non biased Standard deviation
+`statistical.sampleStdDeviation(sample: Array)`
+
+```javascript
+const sample = [1, 2, 3, 4];
+
+const sstd = statistical.sampleVariance(sample);
+console.log(sstd);
+
+// Show in the console :
+// 1.29...
+```
+
+#### InterQuartile Range
+`statistical.interQuartileRange(sample: Array)`
+
+```javascript
+const sample = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
+
+const iq = statistical.sampleVariance(sample);
+console.log(iq);
+
+// Show in the console :
+// 15
+```
