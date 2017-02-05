@@ -350,7 +350,7 @@ console.log(chiSquaredGoodnessOfFit);
 
 ```
 
-### T-test on one sample
+#### T-test on one sample
 `statistical.tTestOneSample(sample: Array, mu: number)`
 
 ```javascript
@@ -364,7 +364,7 @@ console.log(ttest);
 
 ```
 
-### T-test on two sample
+#### T-test on two sample
 
 `statistical.tTestOneSample(sample1: Array, sample2: Array)`
 
