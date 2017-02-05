@@ -45,7 +45,7 @@ console.log(sv);
 ```javascript
 const sample = [1, 2, 3, 4];
 
-const sstd = statistical.sampleVariance(sample);
+const sstd = statistical.sampleStdDeviation(sample);
 console.log(sstd);
 
 // Show in the console :
