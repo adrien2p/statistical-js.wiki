@@ -2,12 +2,12 @@
 
 #### Chi Squared Goodness of Fit
 
-`statistical.chiSquaredGoodnessOfFit(dataSet: Array, distributionType: Function, significance: number)`
+`statistical.chiSquaredGoodnessOfFit(sample: Array, distributionType: Function, significance: number)`
 
 ```javascript
-const dataSet = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
+const sample = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
 const distributionType = statistical.poisson;
-const chiSquaredGoodnessOfFit = statistical.chiSquaredGoodnessOfFit(dataSet, distributionType, 0.005);
+const chiSquaredGoodnessOfFit = statistical.chiSquaredGoodnessOfFit(sample, distributionType, 0.005);
 
 console.log(chiSquaredGoodnessOfFit);
 
@@ -17,11 +17,11 @@ console.log(chiSquaredGoodnessOfFit);
 ```
 
 ### T-test on one sample
-`statistical.tTestOneSample(dataSet: Array, mu: number)`
+`statistical.tTestOneSample(sample: Array, mu: number)`
 
 ```javascript
-const dataSet = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
-const ttest = statistical.tTestOneSample(dataSet, 15);
+const sample = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
+const ttest = statistical.tTestOneSample(sample, 15);
 
 console.log(ttest);
 
@@ -32,12 +32,12 @@ console.log(ttest);
 
 ### T-test on two sample
 
-`statistical.tTestOneSample(dataSet1: Array, dataSet2: Array)`
+`statistical.tTestOneSample(sample1: Array, sample2: Array)`
 
 ```javascript
-const dataSet1 = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
-const dataSet2 = [2, 3, 4, 5, 20, 6, 7, 7, 15, 50, 23, 14, 45];
-const ttest = statistical.tTestOneSample(dataSet1, dataSet2);
+const sample1 = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
+const sample2 = [2, 3, 4, 5, 20, 6, 7, 7, 15, 50, 23, 14, 45];
+const ttest = statistical.tTestOneSample(sample1, sample2);
 
 console.log(ttest);
 
