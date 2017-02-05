@@ -26,6 +26,19 @@ console.log(gm);
 // 2.21...
 ```
 
+#### InterQuartile Range
+`statistical.interQuartileRange(sample: Array)`
+
+```javascript
+const sample = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
+
+const iq = statistical.sampleVariance(sample);
+console.log(iq);
+
+// Show in the console :
+// 15
+```
+
 #### Non biased variance
 `statistical.sampleVariance(sample: Array)`
 
@@ -50,17 +63,4 @@ console.log(sstd);
 
 // Show in the console :
 // 1.29...
-```
-
-#### InterQuartile Range
-`statistical.interQuartileRange(sample: Array)`
-
-```javascript
-const sample = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
-
-const iq = statistical.sampleVariance(sample);
-console.log(iq);
-
-// Show in the console :
-// 15
 ```
