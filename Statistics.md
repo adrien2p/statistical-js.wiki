@@ -2,11 +2,11 @@
 
 #### Min
 
-`statistical.min(sample: Array)`
+`statistical.methods.min(sample: Array)`
 
 ```javascript
 const sample = [0, 1, 2, 3, 4];
-const min = statistical.min(sample);
+const min = statistical.methods.min(sample);
 
 console.log(min);
 
@@ -16,11 +16,11 @@ console.log(min);
 
 #### Max
 
-`statistical.max(sample: Array)`
+`statistical.methods.max(sample: Array)`
 
 ```javascript
 const sample = [0, 1, 2, 3, 4];
-const max = statistical. max(sample);
+const max = statistical.methods. max(sample);
 
 console.log(max);
 
@@ -30,11 +30,11 @@ console.log(max);
 
 #### Sum
 
-`statistical.sum(sample: Array)`
+`statistical.methods.sum(sample: Array)`
 
 ```javascript
 const sample = [0, 1, 2, 3, 4];
-const sums = statistical.sum(sample);
+const sums = statistical.methods.sum(sample);
 
 console.log(sums);
 
@@ -44,14 +44,14 @@ console.log(sums);
 
 #### Median
 
-`statistical.median(sample: Array)`
+`statistical.methods.median(sample: Array)`
 
 ```javascript
 const oddsample = [0, 1, 2, 3, 4];
 const evensample = [1, 2, 3, 4];
 
-const median1 = statistical.median(evensample);
-const median2 = statistical.median(oddsample);
+const median1 = statistical.methods.median(evensample);
+const median2 = statistical.methods.median(oddsample);
 
 console.log(median1);
 console.log(median2);
@@ -63,14 +63,14 @@ console.log(median2);
 
 #### Mode
 
-`statistical.mode(sample: Array)`
+`statistical.methods.mode(sample: Array)`
 
 ```javascript
 const sample1 = [0, 1, 2, 3, 4];
 const sample2 = [0, 1, 1, 2];
 
-const mode1 = statistical.mode(sample1);
-const mode2 = statistical.mode(sample2);
+const mode1 = statistical.methods.mode(sample1);
+const mode2 = statistical.methods.mode(sample2);
 
 console.log(mode1);
 console.log(mode2);
@@ -82,11 +82,11 @@ console.log(mode2);
 
 #### Mean
 
-`statistical.mean(sample: Array)`
+`statistical.methods.mean(sample: Array)`
 
 ```javascript
 const sample = [0, 1, 2, 3, 4];
-const mean = statistical.mean(sample);
+const mean = statistical.methods.mean(sample);
 
 console.log(mean);
 
@@ -96,11 +96,11 @@ console.log(mean);
 
 #### Variance
 
-`statistical.variance(sample: Array)`
+`statistical.methods.variance(sample: Array)`
 
 ```javascript
 const sample = [0, 1, 2, 3, 4];
-const variances = statistical.variance(sample);
+const variances = statistical.methods.variance(sample);
 console.log(variances);
 
 // Show in the console :
@@ -109,11 +109,11 @@ console.log(variances);
 
 #### Standard déviation
 
-`statistical.stdDeviation(sample: Array)`
+`statistical.methods.stdDeviation(sample: Array)`
 
 ```javascript
 const sample = [1, 2, 3];
-const std = statistical.stdDeviation(sample);
+const std = statistical.methods.stdDeviation(sample);
 console.log(std);
 
 // Show in the console :
@@ -122,15 +122,15 @@ console.log(std);
 
 #### Quartile
 
-`statistical.quartile(sample: Array, index?: number)`
+`statistical.methods.quartile(sample: Array, index?: number)`
 
 ```javascript
 const sample = [1, 2, 3, 4, 19, 5, 6, 15, 50, 23, 14, 45];
 
-const allQuartile = statistical.quartile(sample);
+const allQuartile = statistical.methods.quartile(sample);
 console.log(allQuartile);
 
-const specificQuartile = statistical.quartile(sample, 2);
+const specificQuartile = statistical.methods.quartile(sample, 2);
 console.log(specificQuartile);
 
 // Show in the console :
@@ -140,12 +140,12 @@ console.log(specificQuartile);
 
 #### Summary
 
-`statistical.summary(sample: Array)`
+`statistical.methods.summary(sample: Array)`
 
 ```javascript
 const sample = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
 
-const summary = statistical.summary(sample);
+const summary = statistical.methods.summary(sample);
 console.log(summary);
 
 // Show in the console :
@@ -164,12 +164,12 @@ console.log(summary);
 
 #### Percentile
 
-`statistical.percentile(sample: Array, index?: number)`
+`statistical.methods.percentile(sample: Array, index?: number)`
 
 ```javascript
 const sample = [1, 2, 3, 4, 19, 5, 6, 15, 50, 23, 14, 45];
 
-const percentile = statistical.percentile(sample, 30);
+const percentile = statistical.methods.percentile(sample, 30);
 console.log(percentile);
 
 // Show in the console :
@@ -177,12 +177,12 @@ console.log(percentile);
 ```
 
 #### Harmonic mean
-`statistical.harmonicMean(sample: Array)`
+`statistical.methods.harmonicMean(sample: Array)`
 
 ```javascript
 const sample = [1, 2, 3, 4, 5];
 
-const hm = statistical.harmonicMean(sample);
+const hm = statistical.methods.harmonicMean(sample);
 console.log(hm);
 
 // Show in the console :
@@ -190,12 +190,12 @@ console.log(hm);
 ```
 
 #### Geometric mean
-`statistical.geometricMean(sample: Array)`
+`statistical.methods.geometricMean(sample: Array)`
 
 ```javascript
 const sample = [1, 2, 3, 4, 5];
 
-const gm = statistical.geometricMean(sample);
+const gm = statistical.methods.geometricMean(sample);
 console.log(gm);
 
 // Show in the console :
@@ -203,12 +203,12 @@ console.log(gm);
 ```
 
 #### InterQuartile Range
-`statistical.interQuartileRange(sample: Array)`
+`statistical.methods.interQuartileRange(sample: Array)`
 
 ```javascript
 const sample = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
 
-const iq = statistical.sampleVariance(sample);
+const iq = statistical.methods.sampleVariance(sample);
 console.log(iq);
 
 // Show in the console :
@@ -216,12 +216,12 @@ console.log(iq);
 ```
 
 #### Non biased variance
-`statistical.sampleVariance(sample: Array)`
+`statistical.methods.sampleVariance(sample: Array)`
 
 ```javascript
 const sample = [1, 2, 3, 4, 5];
 
-const sv = statistical.sampleVariance(sample);
+const sv = statistical.methods.sampleVariance(sample);
 console.log(sv);
 
 // Show in the console :
@@ -229,12 +229,12 @@ console.log(sv);
 ```
 
 #### Non biased Standard deviation
-`statistical.sampleStdDeviation(sample: Array)`
+`statistical.methods.sampleStdDeviation(sample: Array)`
 
 ```javascript
 const sample = [1, 2, 3, 4];
 
-const sstd = statistical.sampleStdDeviation(sample);
+const sstd = statistical.methods.sampleStdDeviation(sample);
 console.log(sstd);
 
 // Show in the console :
@@ -242,12 +242,12 @@ console.log(sstd);
 ```
 
 #### Covariance
-`statistical.covariance(sample1: Array, sample2: Array)`
+`statistical.methods.covariance(sample1: Array, sample2: Array)`
 
 ```javascript
 const sample1 = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 
 const sample2 = [1, 2, 30, 10, 19, 50, 6, 2, 15, 5, 3, 4, 
-const cov = statistical.covariance(sample1, sample2);
+const cov = statistical.methods.covariance(sample1, sample2);
 
 console.log(cov);
 
@@ -257,12 +257,12 @@ console.log(cov);
 
 #### Factorial
 
-`statistical.factorial(sample: Array)`
+`statistical.methods.factorial(sample: Array)`
 
 ```javascript
 const sample = [1, 2, 3, 4, 5];
 
-const fac = statistical.factorial(sample);
+const fac = statistical.methods.factorial(sample);
 console.log(fac);
 
 // Show in the console :
@@ -271,10 +271,10 @@ console.log(fac);
 
 #### Binomial
 
-`statistical.binomial(trials: Array, probability: number)`
+`statistical.methods.binomial(trials: Array, probability: number)`
 
 ```javascript
-const binomial = statistical.binomial(10, 0.5);
+const binomial = statistical.methods.binomial(10, 0.5);
 
 console.log(binomial);
 
@@ -297,10 +297,10 @@ console.log(binomial);
 
 #### Bernoulli
 
-`statistical.bernoulli(p: number)`
+`statistical.methods.bernoulli(p: number)`
 
 ```javascript
-const bernoulli = statistical.bernoulli(0.5);
+const bernoulli = statistical.methods.bernoulli(0.5);
 
 console.log(bernoulli);
 
@@ -314,10 +314,10 @@ console.log(bernoulli);
 
 #### Poisson
 
-`statistical.poisson(lamba: number)`
+`statistical.methods.poisson(lamba: number)`
 
 ```javascript
-const poisson = statistical.poisson(0.85);
+const poisson = statistical.methods.poisson(0.85);
 
 console.log(poisson);
 
@@ -336,12 +336,12 @@ console.log(poisson);
 
 #### Chi Squared Goodness of Fit
 
-`statistical.chiSquaredGoodnessOfFit(sample: Array, distributionType: Function, significance: number)`
+`statistical.methods.chiSquaredGoodnessOfFit(sample: Array, distributionType: Function, significance: number)`
 
 ```javascript
 const sample = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
-const distributionType = statistical.poisson;
-const chiSquaredGoodnessOfFit = statistical.chiSquaredGoodnessOfFit(sample, distributionType, 0.005);
+const distributionType = statistical.methods.poisson;
+const chiSquaredGoodnessOfFit = statistical.methods.chiSquaredGoodnessOfFit(sample, distributionType, 0.005);
 
 console.log(chiSquaredGoodnessOfFit);
 
@@ -351,11 +351,11 @@ console.log(chiSquaredGoodnessOfFit);
 ```
 
 #### T-test on one sample
-`statistical.tTestOneSample(sample: Array, mu: number)`
+`statistical.methods.tTestOneSample(sample: Array, mu: number)`
 
 ```javascript
 const sample = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
-const ttest = statistical.tTestOneSample(sample, 15);
+const ttest = statistical.methods.tTestOneSample(sample, 15);
 
 console.log(ttest);
 
@@ -366,12 +366,12 @@ console.log(ttest);
 
 #### T-test on two sample
 
-`statistical.tTestOneSample(sample1: Array, sample2: Array)`
+`statistical.methods.tTestOneSample(sample1: Array, sample2: Array)`
 
 ```javascript
 const sample1 = [1, 2, 3, 4, 19, 5, 6, 6, 15, 50, 23, 14, 45];
 const sample2 = [2, 3, 4, 5, 20, 6, 7, 7, 15, 50, 23, 14, 45];
-const ttest = statistical.tTestOneSample(sample1, sample2);
+const ttest = statistical.methods.tTestOneSample(sample1, sample2);
 
 console.log(ttest);
 
