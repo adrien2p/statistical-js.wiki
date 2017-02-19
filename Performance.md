@@ -2,6 +2,8 @@ To provide you with the best performance when using `statistical-js`, this libra
 
 This cache is configurable to choose how many methods and calculations can be saved.
 
+Careful, the cache is not available for machine learning !
+
 ### settings
 
 Default settings :
