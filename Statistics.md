@@ -391,9 +391,9 @@ const perceptron = new statistical.ml.Perceptron({
 });
 
 for (let i = 0; i < 10; i++) {
-    perceptron.train({ in: [1, 1], out: 1 });
-    perceptron.train({ in: [0, 1], out: 0 });
-    perceptron.train({ in: [1, 0], out: 0 });
+    perceptron.train({ in: [1, 1], out: 0 });
+    perceptron.train({ in: [0, 1], out: 1 });
+    perceptron.train({ in: [1, 0], out: 1 });
     perceptron.train({ in: [0, 0], out: 0 });
 }
     
@@ -401,5 +401,5 @@ const res = perceptron.predict([0.2, 1]);
 console.log(res);
 
 // Show in the console :
-// 0
+// 1
 ```
